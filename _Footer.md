@@ -7,6 +7,6 @@
 <br>
 ![image](https://github.com/ahnshy/WinLotto/assets/10896675/2124d5ba-2a41-4acb-8c38-33ffed51e0c3)
 ![image](https://github.com/ahnshy/WinLotto/assets/10896675/2b2dd4d0-79b5-4920-9ada-5efc6e1d4b0d)
-[2024.03.03 ScreenShot]
 <br>
+[2024.03.03 ScreenShot]
 ![image](https://github.com/ahnshy/WinLotto/assets/10896675/77aab343-7b2e-42bb-af5f-c013163fc940)
